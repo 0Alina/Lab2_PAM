@@ -39,7 +39,7 @@ class SpecialitiesWidget extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         const Text(
-          "Specialities most relevant to you",
+          "Specialities most relevant to you ",
           style: TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
         ),
         const SizedBox(height: 20),
